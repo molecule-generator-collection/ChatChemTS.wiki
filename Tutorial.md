@@ -20,7 +20,7 @@ Save the above reward script as `reward_test.py`.
 ### STEP 2. Generate and Save Configuration File
 
 ```text
-Write a config file to generate 500 molecules using the reward file, `reward_test.py` with SAscore filter set to 5.0. Output directory is set to `output_test`.
+Write a config file to generate 5000 molecules using the reward file, `reward_test.py` with SAscore filter set to 5.0. Output directory is set to `output_test`.
 ```
 
 ```text
@@ -37,6 +37,49 @@ Run ChemTSv2 using `config_test.yaml`.
 ```
 
 ### STEP 4. Analyze Result
+
+```text
+I want to analyze the molecule generation result.
+```
+
+## Designing Molecules with a absorption wavelength of 400 using a prediction model
+
+### STEP 1. Create Prediction Model
+
+```text
+I want to create a prediction model using my own dataset.
+```
+
+### STEP 2. Generate and Save Reward File
+
+>[!NOTE]
+>Assuming the output file name of the created prediction model is `flaml_model_test.pkl`.
+
+```text
+I want to design molecules with [YOUR_SPECIFIED_PROPERTY]. Use the prediction model named `flaml_model_test.pkl` to estimate [YOUR_SPECIFIED_PROPERTY].
+```
+
+```text
+Save the above reward script as `reward_test2.py`.
+```
+
+### STEP 3. Generate and Save Configuration File
+
+```text
+Write a config file to generate 5000 molecules using the reward file, `reward_test.py` with SAscore filter set to 5.0. Output directory is set to `output_test2`.
+```
+
+```text
+Save the above configuration as `config_test2.yaml`.
+```
+
+### STEP 4. Run ChemTSv2
+
+```text
+Run ChemTSv2 using `config_test2.yaml`.
+```
+
+### STEP 5. Analyze Result
 
 ```text
 I want to analyze the molecule generation result.
