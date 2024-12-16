@@ -5,6 +5,10 @@
 >- File and directory names for saving is arbitrary and can be freely modified.
 >Consistency across the tutorial is sufficient for proper functionality.  
 
+>[!TIP]
+>Occasionally, STEP 1 may not output the reward code. 
+>If this happens, click "New Chat" and try again.
+
 ## Designing Molecules with a LogP of around 5.0
 
 ### STEP 1. Generate and Save Reward File
