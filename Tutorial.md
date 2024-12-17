@@ -1,5 +1,12 @@
 # Getting Started with ChatChemTS Tutorials
 
+## Table of Contents
+
+[Tutorial 1: Designing Molecules with a LogP of around 5.0](#designing-molecules-with-a-logp-of-around-50)  
+[Tutorial 2: Designing Molecules with an absorption wavelength of 400 using a prediction model](#designing-molecules-with-an-absorption-wavelength-of-400-using-a-prediction-model)
+
+---
+
 >[!NOTE]
 >- Be sure to enter one-codeblock at a time.  
 >- File and directory names for saving is arbitrary and can be freely modified.
