@@ -32,7 +32,8 @@ Save the above configuration as `config_test.yaml`.
 ```
 
 >[!NOTE]
->Supported filter functions in ChemTSv2 are described [here](https://github.com/molecule-generator-collection/ChemTSv2/tree/master/filter). 
+>ChatChemTS currently supports the below filter functions in ChemTSv2.  
+> `Lipinski filter`, `Radical filter`, `PubChem filter`, `SAScore filter`
 
 ### STEP 3. Run ChemTSv2
 
@@ -46,41 +47,46 @@ Run ChemTSv2 using `config_test.yaml`.
 I want to analyze the molecule generation result.
 ```
 
-## Designing Molecules with a absorption wavelength of 400 using a prediction model
+## Designing Molecules with an absorption wavelength of 400 using a prediction model
+
+>[!NOTE]
+> At first, download an example file from the [ChatChemTS](https://github.com/molecule-generator-collection/ChatChemTS/blob/main/example_data/dft_B3LYP_6-31Gx_zinc_for-sale_50000_sampled.csv) repository.
 
 ### STEP 1. Create Prediction Model
 
 ```text
 I want to create a prediction model using my own dataset.
 ```
+>[!NOTE]
+> In this case, you must turn off the Target Value Standardization.
 
 ### STEP 2. Generate and Save Reward File
 
 >[!NOTE]
->Assuming the output file name of the created prediction model is `flaml_model_test.pkl`.
+>Assuming the output file name of the created prediction model is `flaml_model.pkl`.
 
 ```text
-I want to design molecules with [YOUR_SPECIFIED_PROPERTY]. Use the prediction model named `flaml_model_test.pkl` to estimate [YOUR_SPECIFIED_PROPERTY].
+I want to design molecules with an absorption wavelength of 400 nm. Use the prediction model named `flaml_model.pkl` to estimate the absorption wavelength.
 ```
 
 ```text
-Save the above reward script as `reward_test2.py`.
+Save the above reward script as `reward_aw400.py`.
 ```
 
 ### STEP 3. Generate and Save Configuration File
 
 ```text
-Write a config file to generate 5000 molecules using the reward file, `reward_test.py` with SAscore filter set to 5.0. Output directory is set to `output_test2`.
+Write a config file to generate 1000 molecules using the reward file, `reward_aw400.py` with SAscore filter set to 5.0 and Radical filter. Output directory is set to `output_aw400`.
 ```
 
 ```text
-Save the above configuration as `config_test2.yaml`.
+Save the above configuration as `config_aw400.yaml`.
 ```
 
 ### STEP 4. Run ChemTSv2
 
 ```text
-Run ChemTSv2 using `config_test2.yaml`.
+Run ChemTSv2 using `config_aw400.yaml`.
 ```
 
 ### STEP 5. Analyze Result
