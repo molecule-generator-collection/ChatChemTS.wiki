@@ -1,5 +1,3 @@
-# Developer Document
-
 Under Construction.
 
 ## Basic Information
