@@ -1,12 +1,22 @@
-Under Construction.
-
 ## Basic Information
 
+<div align="center">
+  <img src=https://github.com/molecule-generator-collection/ChatChemTS/wiki/system_diagram_rev1_outlined.png width=60%>
+</div>
+
+Each component is implemented in the following files:
+
+- Agent: [chatbot_app/app.py](https://github.com/molecule-generator-collection/ChatChemTS/blob/main/chatbot_app/app.py)
+- Prediction Model Builder: [model_builder_app/app.py](https://github.com/molecule-generator-collection/ChatChemTS/blob/main/model_builder_app/app.py)
+- Molecule Generation Analyzer: [analysis_app/analysis.py](https://github.com/molecule-generator-collection/ChatChemTS/blob/main/analysis_app/analysis.py)
+- ChemTSv2 API: [api_chemtsv2/main.py](https://github.com/molecule-generator-collection/ChatChemTS/blob/main/api_chemtsv2/main.py)
+- Reward generator, Config generator, and File I/O tools: [chatbot_app/tools.py](https://github.com/molecule-generator-collection/ChatChemTS/blob/main/chatbot_app/tools.py)
+- Shared Directory: [shared_dir/](https://github.com/molecule-generator-collection/ChatChemTS/tree/main/shared_dir)
+- Application Management Command: [manage_app.sh](https://github.com/molecule-generator-collection/ChatChemTS/blob/main/manage_app.sh)
+- Docker Compose: [docker-compose.yaml](https://github.com/molecule-generator-collection/ChatChemTS/blob/main/docker-compose.yaml)
+
+
 ## Customize ChatChemTS
-
-### Customize Reward Generator Tool
-
-### Customize Config Generator Tool
 
 ### Change OpenAI's LLM to Another
 
@@ -49,6 +59,14 @@ If the new LLM requires API keys or other credentials to be defined as environme
 - `docker-compose.yaml`
 
 Replace the references to `OPENAI_API_KEY` with the corresponding keys or environment variables for your chosen LLM.
+
+### Customize Reward Generator Tool
+
+Under construction.
+
+### Customize Config Generator Tool
+
+Under construction.
 
 ## Debug
 
