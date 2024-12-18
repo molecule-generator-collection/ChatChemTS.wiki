@@ -4,6 +4,8 @@
   <img src=https://github.com/molecule-generator-collection/ChatChemTS/wiki/system_diagram_rev1_outlined.png width=60%>
 </div>
 
+### File Locations for Each Component
+
 Each component is implemented in the following files:
 
 - Agent: [chatbot_app/app.py](https://github.com/molecule-generator-collection/ChatChemTS/blob/main/chatbot_app/app.py)
@@ -15,6 +17,20 @@ Each component is implemented in the following files:
 - Application Management Command: [manage_app.sh](https://github.com/molecule-generator-collection/ChatChemTS/blob/main/manage_app.sh)
 - Docker Compose: [docker-compose.yaml](https://github.com/molecule-generator-collection/ChatChemTS/blob/main/docker-compose.yaml)
 
+### Environment Variables
+
+The `.env` file contains the port information for each Web App and the API key.
+Below is the current configuration:
+
+```text
+OPENAI_API_KEY=''
+CHATBOT_PORT=8000
+MODEL_BUILDER_PORT=8001
+ANALYSIS_PORT=8002
+CHEMTS_PORT=8003
+```
+
+This configuration information is used during Docker Compose operations.
 
 ## Customize ChatChemTS
 
@@ -57,6 +73,7 @@ If the new LLM requires API keys or other credentials to be defined as environme
 
 - `manage_app.sh`
 - `docker-compose.yaml`
+- `.env`
 
 Replace the references to `OPENAI_API_KEY` with the corresponding keys or environment variables for your chosen LLM.
 
