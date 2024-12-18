@@ -90,6 +90,40 @@ If the new LLM requires API keys or other credentials to be defined as environme
 
 Replace the references to `OPENAI_API_KEY` with the corresponding keys or environment variables for your chosen LLM.
 
+### Add New Molecule Generator
+
+If you have a molecule generation AI with a similar specification to ChemTSv2, you can extend ChatChemTS by following the steps below.
+
+>[!NOTE]
+> ChemTSv2 specifications include:
+> - The reward function and config file are defined independently.
+> - The config file is passed as an argument and can be executed via CLI.
+> - The config file defines the reward file path, output directory, number of generated molecules, and other parameters.  
+>
+> For further details, please refer to the [ChemTSv2](https://wires.onlinelibrary.wiley.com/doi/full/10.1002/wcms.1680) paper
+
+#### 1. Define New Function in `api_chemtsv2/main.py`
+
+- Create a function similar to `run_chemtsv2()` that takes the path to a config file as input, executes the molecule generation process using `subprocess.run()`, and returns the directory name containing the output files.
+- Update the corresponding API endpoint by `replacing @app.post("/run/")` with `@app.post("/run_[ANYWORD]")` to avoid conflicts with existing routes.
+
+#### 2. Define New Tool in `chatbot_app/tools.py`
+
+- Use `ChemTSv2ApiTool` as a reference to define a new tool that interacts with the API endpoint defined in Step 1.
+- Ensure that the tool sends requests to the URL you configured and accepts the path to the config file as input.
+- For details on how to define a custom tool, refer to the LangChain documentation: [LangChain Custom Tools](https://python.langchain.com/v0.1/docs/modules/tools/custom_tools/)
+- Include the newly defined tool in the `prepare_tools()` function.
+- Ensure the description field is clearly written, as it plays a crucial role in helping the agent decide when to use this tool.
+
+#### 3. Update Prompts in `chatbot_app/prompts.py`
+
+- Modify the system message and prompts to include the name of your new molecule generation AI, in addition to "ChemTSv2," wherever it appears. Use the name specified in the tool's description.
+
+#### 4. Execution in Chat
+
+- When running the AI, type chat like `Run [YOUR_AI_NAME] using config.yaml` in the chat interface. The agent should correctly interpret the request and execute molecule generation using the newly added AI.
+
+
 ### Customize Reward Generator Tool
 
 Under construction.
