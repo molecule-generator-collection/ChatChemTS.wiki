@@ -32,6 +32,19 @@ CHEMTS_PORT=8003
 
 This configuration information is used during Docker Compose operations.
 
+### How to Update Dependencies of Each Component
+
+Each component manages its dependencies using Poetry, and Docker images are built based on the `poetry.lock` file.
+So, when adding or updating packages, please follow the steps below:
+
+1. Update the `[tool.poetry.dependencies]` section in `pyproject.toml`
+2. Run the `poetry lock` command to update the `poetry.lock` file.
+
+This ensures the changes are properly reflected in the dependency management and Docker image builds.　
+
+>[!NOTE]
+> If Docker containers or images already exist, make sure to remove them by running `bash manage_app.sh clean` before deploying the updated version.
+
 ## Customize ChatChemTS
 
 ### Change OpenAI's LLM to Another
