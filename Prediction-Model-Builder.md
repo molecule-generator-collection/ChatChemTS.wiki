@@ -2,7 +2,7 @@ This tool offers a GUI application that allows users to build their own predicti
 
 The application accepts two input types: a CSV file for building general prediction models and a UniProt ID for constructing quantitative structure-activity relationship (QSAR) models from the ChEMBL database. 
 
-## 1. Upload CSV File
+## Case 1. Upload CSV File
 
 When a user uploads a CSV file, it is rendered as a table on the interface to enable the user to verify its content. 
 To build prediction models, the user must select the names of two columns: one containing molecule structures in the SMILES format and another containing the values you want to predict. 
@@ -44,7 +44,7 @@ If the values of the target variable are not normalized, the user should employ 
 
 Once all the settings are finalized, this tool runs the AutoML process to find quality models and saves the model that performs best on the test dataset for use in a reward function. 
 
-## 2. Fetch Data from ChEMBL Database Using UniProt ID
+## Case 2. Fetch Data from ChEMBL Database Using UniProt ID
 
 When a user inputs a UniProt ID, the application fetches and processes data from the ChEMBL database using the ChEMBL webresource client package.
  
