@@ -10,7 +10,7 @@
 >[!NOTE]
 >- Be sure to enter one-codeblock at a time.  
 >- File and directory names for saving is arbitrary and can be freely modified.
->Consistency across the tutorial is sufficient for proper functionality.  
+>Maintaining consistency across the tutorial is the user's responsibility and is essential for proper functionality, even when adapting ChatChemTS for their own use.  
 
 >[!TIP]
 >Occasionally, STEP 1 may not output the reward code. 
