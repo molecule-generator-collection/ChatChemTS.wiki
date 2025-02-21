@@ -101,3 +101,10 @@ Run ChemTSv2 using `config_aw400.yaml`.
 ```text
 I want to analyze the molecule generation result.
 ```
+
+## Tips
+
+### Reuse and modify the files from an old chat for a new chat
+
+Files and directories specified by a user during interactions with ChatChemTS are stored under the `ChatChemTS/shared_dir` directory. 
+So, a user can reuse and modify these reward and configuration files directly using a text editor and then running ChemTSv2 by specifying the edited configuration file, which may include a setting for the edited reward file, in the prompt, following the same steps as in the above tutorials.
